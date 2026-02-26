@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Multiplayer Escape Room</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<h1>🗝 Multiplayer Escape Room</h1>
+
+<div id="login">
+    <input id="username" placeholder="Username">
+    <input id="room" placeholder="Room Code">
+    <button onclick="createRoom()">Create Room</button>
+    <button onclick="joinRoom()">Join Room</button>
+</div>
+
+<div id="game" hidden>
+    <h2>🚪 Level <span id="level"></span></h2>
+    <p id="puzzle"></p>
+
+    <input id="answer" placeholder="Answer">
+    <button onclick="submitAnswer()">Submit</button>
+
+    <h3>🏆 Scores</h3>
+    <ul id="scores"></ul>
+
+    <div id="chat">
+        <input id="msg" placeholder="Message">
+        <button onclick="sendMessage()">Send</button>
+        <div id="messages"></div>
+    </div>
+</div>
+
+<script src="https://cdn.socket.io/4.7.2/socket.io.min.js"></script>
+<script src="/static/main.js"></script>
+</body>
+</html>
